@@ -8,7 +8,7 @@
 <br/><br/>
 
 
-> <font size="7">[Ada is powering satellites, aircraft, ships, power plants, surgical robots](http://www.seas.gwu.edu/%7Emfeldman/ada-project-summary.html), drones, CNCs, servers, games and coffee makers.</font>
+> <font size="7">[Ada is powering satellites, aircraft, ships, power plants, surgical robots](https://www.adaic.org/advantages/projects/), drones, CNCs, servers, games and coffee makers.</font>
 > Ada is arguably the most { <b>performant</b> &cap; <b>capable</b> &cap; <b>precise</b> &cap; <b>readable</b> &cap; <b>mature</b> } programming language.
 > Ada is alive and kicking!
 >
